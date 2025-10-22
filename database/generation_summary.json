@@ -1,0 +1,75 @@
+{
+  "totalProducts": 280,
+  "totalListings": 1400,
+  "categoriesCount": 10,
+  "merchantsCount": 5,
+  "categories": [
+    {
+      "name": "Pantry Staples",
+      "itemCount": 40
+    },
+    {
+      "name": "Dairy",
+      "itemCount": 30
+    },
+    {
+      "name": "Eggs",
+      "itemCount": 20
+    },
+    {
+      "name": "Vegetables",
+      "itemCount": 40
+    },
+    {
+      "name": "Fruits",
+      "itemCount": 40
+    },
+    {
+      "name": "Meat & Seafood",
+      "itemCount": 30
+    },
+    {
+      "name": "Beverages",
+      "itemCount": 20
+    },
+    {
+      "name": "Snacks",
+      "itemCount": 20
+    },
+    {
+      "name": "Frozen Foods",
+      "itemCount": 20
+    },
+    {
+      "name": "Bakery",
+      "itemCount": 20
+    }
+  ],
+  "merchants": [
+    {
+      "name": "Fresh Market",
+      "priceStrategy": "Discount",
+      "deliveryPromise": "Today by 6pm"
+    },
+    {
+      "name": "QuickGrocery",
+      "priceStrategy": "Discount",
+      "deliveryPromise": "Same day delivery"
+    },
+    {
+      "name": "Organic Plus",
+      "priceStrategy": "Premium",
+      "deliveryPromise": "Tomorrow by 2pm"
+    },
+    {
+      "name": "Budget Mart",
+      "priceStrategy": "Discount",
+      "deliveryPromise": "2-3 business days"
+    },
+    {
+      "name": "Gourmet Foods Co",
+      "priceStrategy": "Premium",
+      "deliveryPromise": "Next day delivery"
+    }
+  ]
+}
