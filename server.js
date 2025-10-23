@@ -9,14 +9,23 @@ const app = express()
 const port = process.env.PORT || 3002
 
 // Middleware
-app.use(cors())
+const corsOptions = {
+  origin: [
+    'http://localhost:3000',
+    'http://localhost:5173',
+    'https://precious-quokka-1082a6.netlify.app'
+  ],
+  credentials: true
+}
+app.use(cors(corsOptions))
 app.use(express.json())
 
-// Serve static images from the Product details directory
+// Serve static images from the Product details directory (fallback for local development)
 const productImagesPath = path.join(__dirname, '..', 'Product details')
 if (fs.existsSync(productImagesPath)) {
   app.use('/images', express.static(productImagesPath))
-  console.log(`📸 Serving images from: ${productImagesPath}`)
+  console.log(`📸 Serving local images from: ${productImagesPath}`)
+  console.log(`💡 Note: After S3 migration, images will be served from S3`)
 }
 
 // Database connection

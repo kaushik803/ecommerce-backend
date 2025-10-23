@@ -1,0 +1,511 @@
+{
+  "timestamp": "2025-10-23T05:35:10.035Z",
+  "batchSize": 100,
+  "summary": {
+    "total": 50,
+    "successful": 50,
+    "failed": 0
+  },
+  "results": [
+    {
+      "productId": "prod_swagath_24m_org_green_tea_35_1672",
+      "productName": "24M Org Green Tea - 3.5oz",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1671_24M_Org_Green_Tea_-_3.5oz.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1671_24M_Org_Green_Tea_-_3.5oz.jpg",
+      "s3Key": "products/beverages/Beverages_1671_24M_Org_Green_Tea_-_3.5oz.jpg",
+      "imageFile": "Beverages_1671_24M_Org_Green_Tea_-_3.5oz.jpg"
+    },
+    {
+      "productId": "prod_swagath_24m_org_tulsi_ginger_1674",
+      "productName": "24M Org Tulsi Ginger Tea - 1.75oz",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1673_24M_Org_Tulsi_Ginger_Tea_-_1.75oz.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1673_24M_Org_Tulsi_Ginger_Tea_-_1.75oz.jpg",
+      "s3Key": "products/beverages/Beverages_1673_24M_Org_Tulsi_Ginger_Tea_-_1.75oz.jpg",
+      "imageFile": "Beverages_1673_24M_Org_Tulsi_Ginger_Tea_-_1.75oz.jpg"
+    },
+    {
+      "productId": "prod_swagath_24m_org_tulsi_green__1675",
+      "productName": "24M Org Tulsi Green Tea - 1.75oz",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1674_24M_Org_Tulsi_Green_Tea_-_1.75oz.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1674_24M_Org_Tulsi_Green_Tea_-_1.75oz.jpg",
+      "s3Key": "products/beverages/Beverages_1674_24M_Org_Tulsi_Green_Tea_-_1.75oz.jpg",
+      "imageFile": "Beverages_1674_24M_Org_Tulsi_Green_Tea_-_1.75oz.jpg"
+    },
+    {
+      "productId": "prod_swagath_24m_organic_tulsi_gi_1520",
+      "productName": "24M Organic Tulsi Ginger Tea Bags 1.32oz",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1519_24M_Organic_Tulsi_Ginger_Tea_Bags_1.32oz.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1519_24M_Organic_Tulsi_Ginger_Tea_Bags_1.32oz.jpg",
+      "s3Key": "products/beverages/Beverages_1519_24M_Organic_Tulsi_Ginger_Tea_Bags_1.32oz.jpg",
+      "imageFile": "Beverages_1519_24M_Organic_Tulsi_Ginger_Tea_Bags_1.32oz.jpg"
+    },
+    {
+      "productId": "prod_swagath_amul_koolcofee_can_2_1398",
+      "productName": "AMUL KOOL-COFEE (CAN) 200 ML",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1397_AMUL_KOOL-COFEE_(CAN)_200_ML.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1397_AMUL_KOOL-COFEE_%28CAN%29_200_ML.jpg",
+      "s3Key": "products/beverages/Beverages_1397_AMUL_KOOL-COFEE_(CAN)_200_ML.jpg",
+      "imageFile": "Beverages_1397_AMUL_KOOL-COFEE_(CAN)_200_ML.jpg"
+    },
+    {
+      "productId": "prod_swagath_amul_kool_shakers_ba_1644",
+      "productName": "Amul Kool Shakers Badam 200ml",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1643_Amul_Kool_Shakers_Badam_200ml.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1643_Amul_Kool_Shakers_Badam_200ml.jpg",
+      "s3Key": "products/beverages/Beverages_1643_Amul_Kool_Shakers_Badam_200ml.jpg",
+      "imageFile": "Beverages_1643_Amul_Kool_Shakers_Badam_200ml.jpg"
+    },
+    {
+      "productId": "prod_swagath_amul_lassi_1_liter_1645",
+      "productName": "Amul Lassi 1 Liter",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1644_Amul_Lassi_1_Liter.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1644_Amul_Lassi_1_Liter.jpg",
+      "s3Key": "products/beverages/Beverages_1644_Amul_Lassi_1_Liter.jpg",
+      "imageFile": "Beverages_1644_Amul_Lassi_1_Liter.jpg"
+    },
+    {
+      "productId": "prod_swagath_anand_coffee_powder__1613",
+      "productName": "Anand Coffee Powder (Chic) 250gm",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1612_Anand_Coffee_Powder_(Chic)_250gm.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1612_Anand_Coffee_Powder_%28Chic%29_250gm.jpg",
+      "s3Key": "products/beverages/Beverages_1612_Anand_Coffee_Powder_(Chic)_250gm.jpg",
+      "imageFile": "Beverages_1612_Anand_Coffee_Powder_(Chic)_250gm.jpg"
+    },
+    {
+      "productId": "prod_swagath_anand_instant_sathu__1523",
+      "productName": "Anand Instant Sathu Powder 2LB",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1522_Anand_Instant_Sathu_Powder_2LB.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1522_Anand_Instant_Sathu_Powder_2LB.jpg",
+      "s3Key": "products/beverages/Beverages_1522_Anand_Instant_Sathu_Powder_2LB.jpg",
+      "imageFile": "Beverages_1522_Anand_Instant_Sathu_Powder_2LB.jpg"
+    },
+    {
+      "productId": "prod_swagath_araku_coffee_selecti_1444",
+      "productName": "Araku Coffee Selection - 250gm",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1443_Araku_Coffee_Selection_-_250gm.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1443_Araku_Coffee_Selection_-_250gm.jpg",
+      "s3Key": "products/beverages/Beverages_1443_Araku_Coffee_Selection_-_250gm.jpg",
+      "imageFile": "Beverages_1443_Araku_Coffee_Selection_-_250gm.jpg"
+    },
+    {
+      "productId": "prod_swagath_bru_instant_coffee_b_1263",
+      "productName": "BRU Instant Coffee BTL 200gm",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1262_BRU_Instant_Coffee_BTL_200gm.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1262_BRU_Instant_Coffee_BTL_200gm.jpg",
+      "s3Key": "products/beverages/Beverages_1262_BRU_Instant_Coffee_BTL_200gm.jpg",
+      "imageFile": "Beverages_1262_BRU_Instant_Coffee_BTL_200gm.jpg"
+    },
+    {
+      "productId": "prod_swagath_badshah_kamal_tea_ma_1655",
+      "productName": "Badshah Kamal Tea Masala - 100gm",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1654_Badshah_Kamal_Tea_Masala_-_100gm.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1654_Badshah_Kamal_Tea_Masala_-_100gm.jpg",
+      "s3Key": "products/beverages/Beverages_1654_Badshah_Kamal_Tea_Masala_-_100gm.jpg",
+      "imageFile": "Beverages_1654_Badshah_Kamal_Tea_Masala_-_100gm.jpg"
+    },
+    {
+      "productId": "prod_swagath_boost_500_gm_1625",
+      "productName": "Boost - 500 Gm",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1624_Boost_-_500_Gm.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1624_Boost_-_500_Gm.jpg",
+      "s3Key": "products/beverages/Beverages_1624_Boost_-_500_Gm.jpg",
+      "imageFile": "Beverages_1624_Boost_-_500_Gm.jpg"
+    },
+    {
+      "productId": "prod_swagath_brook_bond_3_roses_t_1615",
+      "productName": "Brook Bond 3 Roses Tea - 250gm",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1614_Brook_Bond_3_Roses_Tea_-_250gm.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1614_Brook_Bond_3_Roses_Tea_-_250gm.jpg",
+      "s3Key": "products/beverages/Beverages_1614_Brook_Bond_3_Roses_Tea_-_250gm.jpg",
+      "imageFile": "Beverages_1614_Brook_Bond_3_Roses_Tea_-_250gm.jpg"
+    },
+    {
+      "productId": "prod_swagath_brook_bond_red_label_1526",
+      "productName": "Brook Bond Red Label Black Tea Bags Round 216Bag",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1525_Brook_Bond_Red_Label_Black_Tea_Bags_Round_216Bag.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1525_Brook_Bond_Red_Label_Black_Tea_Bags_Round_216Bag.jpg",
+      "s3Key": "products/beverages/Beverages_1525_Brook_Bond_Red_Label_Black_Tea_Bags_Round_216Bag.jpg",
+      "imageFile": "Beverages_1525_Brook_Bond_Red_Label_Black_Tea_Bags_Round_216Bag.jpg"
+    },
+    {
+      "productId": "prod_swagath_brook_bond_red_label_1687",
+      "productName": "Brook Bond Red Label Natural Care Tea - 250gm",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1686_Brook_Bond_Red_Label_Natural_Care_Tea_-_250gm.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1686_Brook_Bond_Red_Label_Natural_Care_Tea_-_250gm.jpg",
+      "s3Key": "products/beverages/Beverages_1686_Brook_Bond_Red_Label_Natural_Care_Tea_-_250gm.jpg",
+      "imageFile": "Beverages_1686_Brook_Bond_Red_Label_Natural_Care_Tea_-_250gm.jpg"
+    },
+    {
+      "productId": "prod_swagath_brook_bond_red_label_1686",
+      "productName": "Brook Bond Red Label Natural Care Tea - 500gm",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1685_Brook_Bond_Red_Label_Natural_Care_Tea_-_500gm.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1685_Brook_Bond_Red_Label_Natural_Care_Tea_-_500gm.jpg",
+      "s3Key": "products/beverages/Beverages_1685_Brook_Bond_Red_Label_Natural_Care_Tea_-_500gm.jpg",
+      "imageFile": "Beverages_1685_Brook_Bond_Red_Label_Natural_Care_Tea_-_500gm.jpg"
+    },
+    {
+      "productId": "prod_swagath_brook_bond_red_label_1267",
+      "productName": "Brook Bond Red Label Tea 1.8KG",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1266_Brook_Bond_Red_Label_Tea_1.8KG.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1266_Brook_Bond_Red_Label_Tea_1.8KG.jpg",
+      "s3Key": "products/beverages/Beverages_1266_Brook_Bond_Red_Label_Tea_1.8KG.jpg",
+      "imageFile": "Beverages_1266_Brook_Bond_Red_Label_Tea_1.8KG.jpg"
+    },
+    {
+      "productId": "prod_swagath_brook_bond_red_label_1623",
+      "productName": "Brook Bond Red Label Tea 2KG (4x500gm)",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1622_Brook_Bond_Red_Label_Tea_2KG_(4x500gm).jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1622_Brook_Bond_Red_Label_Tea_2KG_%284x500gm%29.jpg",
+      "s3Key": "products/beverages/Beverages_1622_Brook_Bond_Red_Label_Tea_2KG_(4x500gm).jpg",
+      "imageFile": "Beverages_1622_Brook_Bond_Red_Label_Tea_2KG_(4x500gm).jpg"
+    },
+    {
+      "productId": "prod_swagath_brook_bond_red_label_1614",
+      "productName": "Brook Bond Red Label Tea Bags Square 216 Bags",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1613_Brook_Bond_Red_Label_Tea_Bags_Square_216_Bags.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1613_Brook_Bond_Red_Label_Tea_Bags_Square_216_Bags.jpg",
+      "s3Key": "products/beverages/Beverages_1613_Brook_Bond_Red_Label_Tea_Bags_Square_216_Bags.jpg",
+      "imageFile": "Beverages_1613_Brook_Bond_Red_Label_Tea_Bags_Square_216_Bags.jpg"
+    },
+    {
+      "productId": "prod_swagath_brook_bond_taj_mahal_1525",
+      "productName": "Brook Bond Taj Mahal Tea - 200gm",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1524_Brook_Bond_Taj_Mahal_Tea_-_200gm.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1524_Brook_Bond_Taj_Mahal_Tea_-_200gm.jpg",
+      "s3Key": "products/beverages/Beverages_1524_Brook_Bond_Taj_Mahal_Tea_-_200gm.jpg",
+      "imageFile": "Beverages_1524_Brook_Bond_Taj_Mahal_Tea_-_200gm.jpg"
+    },
+    {
+      "productId": "prod_swagath_brook_bond_taj_mahal_1488",
+      "productName": "Brook Bond Taj Mahal Tea - 450gm",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1487_Brook_Bond_Taj_Mahal_Tea_-_450gm.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1487_Brook_Bond_Taj_Mahal_Tea_-_450gm.jpg",
+      "s3Key": "products/beverages/Beverages_1487_Brook_Bond_Taj_Mahal_Tea_-_450gm.jpg",
+      "imageFile": "Beverages_1487_Brook_Bond_Taj_Mahal_Tea_-_450gm.jpg"
+    },
+    {
+      "productId": "prod_swagath_brooke_bond_red_labe_1683",
+      "productName": "Brooke Bond Red Label 100 Tea Bags",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1682_Brooke_Bond_Red_Label_100_Tea_Bags.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1682_Brooke_Bond_Red_Label_100_Tea_Bags.jpg",
+      "s3Key": "products/beverages/Beverages_1682_Brooke_Bond_Red_Label_100_Tea_Bags.jpg",
+      "imageFile": "Beverages_1682_Brooke_Bond_Red_Label_100_Tea_Bags.jpg"
+    },
+    {
+      "productId": "prod_swagath_brooke_bond_taj_maha_1519",
+      "productName": "Brooke Bond Taj Mahal Orange Pekoe Black Tea - 15.8oz",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1518_Brooke_Bond_Taj_Mahal_Orange_Pekoe_Black_Tea_-_15.8oz.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1518_Brooke_Bond_Taj_Mahal_Orange_Pekoe_Black_Tea_-_15.8oz.jpg",
+      "s3Key": "products/beverages/Beverages_1518_Brooke_Bond_Taj_Mahal_Orange_Pekoe_Black_Tea_-_15.8oz.jpg",
+      "imageFile": "Beverages_1518_Brooke_Bond_Taj_Mahal_Orange_Pekoe_Black_Tea_-_15.8oz.jpg"
+    },
+    {
+      "productId": "prod_swagath_brooke_bond_taj_maha_1624",
+      "productName": "Brooke Bond Taj Mahal Tea 1KG",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1623_Brooke_Bond_Taj_Mahal_Tea_1KG.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1623_Brooke_Bond_Taj_Mahal_Tea_1KG.jpg",
+      "s3Key": "products/beverages/Beverages_1623_Brooke_Bond_Taj_Mahal_Tea_1KG.jpg",
+      "imageFile": "Beverages_1623_Brooke_Bond_Taj_Mahal_Tea_1KG.jpg"
+    },
+    {
+      "productId": "prod_swagath_bru_green_label_coff_1571",
+      "productName": "Bru Green Label Coffee - 200gm",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1570_Bru_Green_Label_Coffee_-_200gm.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1570_Bru_Green_Label_Coffee_-_200gm.jpg",
+      "s3Key": "products/beverages/Beverages_1570_Bru_Green_Label_Coffee_-_200gm.jpg",
+      "imageFile": "Beverages_1570_Bru_Green_Label_Coffee_-_200gm.jpg"
+    },
+    {
+      "productId": "prod_swagath_bru_green_label_coff_1564",
+      "productName": "Bru Green Label Coffee - 200gm (Jar)",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1563_Bru_Green_Label_Coffee_-_200gm_(Jar).jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1563_Bru_Green_Label_Coffee_-_200gm_%28Jar%29.jpg",
+      "s3Key": "products/beverages/Beverages_1563_Bru_Green_Label_Coffee_-_200gm_(Jar).jpg",
+      "imageFile": "Beverages_1563_Bru_Green_Label_Coffee_-_200gm_(Jar).jpg"
+    },
+    {
+      "productId": "prod_swagath_bru_instant_coffee_1_1327",
+      "productName": "Bru Instant Coffee - 100gm",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1326_Bru_Instant_Coffee_-_100gm.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1326_Bru_Instant_Coffee_-_100gm.jpg",
+      "s3Key": "products/beverages/Beverages_1326_Bru_Instant_Coffee_-_100gm.jpg",
+      "imageFile": "Beverages_1326_Bru_Instant_Coffee_-_100gm.jpg"
+    },
+    {
+      "productId": "prod_swagath_bru_instant_coffee_2_1331",
+      "productName": "Bru Instant Coffee - 200gm",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1330_Bru_Instant_Coffee_-_200gm.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1330_Bru_Instant_Coffee_-_200gm.jpg",
+      "s3Key": "products/beverages/Beverages_1330_Bru_Instant_Coffee_-_200gm.jpg",
+      "imageFile": "Beverages_1330_Bru_Instant_Coffee_-_200gm.jpg"
+    },
+    {
+      "productId": "prod_swagath_bru_instant_coffee_3_1504",
+      "productName": "Bru Instant Coffee - 390gm",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1503_Bru_Instant_Coffee_-_390gm.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1503_Bru_Instant_Coffee_-_390gm.jpg",
+      "s3Key": "products/beverages/Beverages_1503_Bru_Instant_Coffee_-_390gm.jpg",
+      "imageFile": "Beverages_1503_Bru_Instant_Coffee_-_390gm.jpg"
+    },
+    {
+      "productId": "prod_swagath_c_somabhai_tea_saran_1563",
+      "productName": "C. Somabhai Tea Sarangi Somabhai 2LB",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1562_C._Somabhai_Tea_Sarangi_Somabhai_2LB.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1562_C._Somabhai_Tea_Sarangi_Somabhai_2LB.jpg",
+      "s3Key": "products/beverages/Beverages_1562_C._Somabhai_Tea_Sarangi_Somabhai_2LB.jpg",
+      "imageFile": "Beverages_1562_C._Somabhai_Tea_Sarangi_Somabhai_2LB.jpg"
+    },
+    {
+      "productId": "prod_swagath_cadbury_bournvita_1k_1342",
+      "productName": "Cadbury Bournvita - 1kg",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1341_Cadbury_Bournvita_-_1kg.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1341_Cadbury_Bournvita_-_1kg.jpg",
+      "s3Key": "products/beverages/Beverages_1341_Cadbury_Bournvita_-_1kg.jpg",
+      "imageFile": "Beverages_1341_Cadbury_Bournvita_-_1kg.jpg"
+    },
+    {
+      "productId": "prod_swagath_cadbury_cocoa_powder_1548",
+      "productName": "Cadbury Cocoa Powder - 250gm",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1547_Cadbury_Cocoa_Powder_-_250gm.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1547_Cadbury_Cocoa_Powder_-_250gm.jpg",
+      "s3Key": "products/beverages/Beverages_1547_Cadbury_Cocoa_Powder_-_250gm.jpg",
+      "imageFile": "Beverages_1547_Cadbury_Cocoa_Powder_-_250gm.jpg"
+    },
+    {
+      "productId": "prod_swagath_cadbury_drinking_cho_1344",
+      "productName": "Cadbury Drinking Chocolate",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1343_Cadbury_Drinking_Chocolate.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1343_Cadbury_Drinking_Chocolate.jpg",
+      "s3Key": "products/beverages/Beverages_1343_Cadbury_Drinking_Chocolate.jpg",
+      "imageFile": "Beverages_1343_Cadbury_Drinking_Chocolate.jpg"
+    },
+    {
+      "productId": "prod_swagath_complan_plain_500gm_1646",
+      "productName": "Complan Plain - 500gm",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1645_Complan_Plain_-_500gm.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1645_Complan_Plain_-_500gm.jpg",
+      "s3Key": "products/beverages/Beverages_1645_Complan_Plain_-_500gm.jpg",
+      "imageFile": "Beverages_1645_Complan_Plain_-_500gm.jpg"
+    },
+    {
+      "productId": "prod_swagath_continental_speciale_1473",
+      "productName": "Continental Speciale Coffee - 100gm",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1472_Continental_Speciale_Coffee_-_100gm.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1472_Continental_Speciale_Coffee_-_100gm.jpg",
+      "s3Key": "products/beverages/Beverages_1472_Continental_Speciale_Coffee_-_100gm.jpg",
+      "imageFile": "Beverages_1472_Continental_Speciale_Coffee_-_100gm.jpg"
+    },
+    {
+      "productId": "prod_swagath_cothas_coffee_454gm_1265",
+      "productName": "Cothas Coffee - 454gm",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1264_Cothas_Coffee_-_454gm.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1264_Cothas_Coffee_-_454gm.jpg",
+      "s3Key": "products/beverages/Beverages_1264_Cothas_Coffee_-_454gm.jpg",
+      "imageFile": "Beverages_1264_Cothas_Coffee_-_454gm.jpg"
+    },
+    {
+      "productId": "prod_swagath_cothas_coffee_200gm_1570",
+      "productName": "Cothas Coffee 200gm",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1569_Cothas_Coffee_200gm.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1569_Cothas_Coffee_200gm.jpg",
+      "s3Key": "products/beverages/Beverages_1569_Cothas_Coffee_200gm.jpg",
+      "imageFile": "Beverages_1569_Cothas_Coffee_200gm.jpg"
+    },
+    {
+      "productId": "prod_swagath_crescent_date_syrup__1579",
+      "productName": "Crescent Date Syrup Bottle 340gm",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1578_Crescent_Date_Syrup_Bottle_340gm.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1578_Crescent_Date_Syrup_Bottle_340gm.jpg",
+      "s3Key": "products/beverages/Beverages_1578_Crescent_Date_Syrup_Bottle_340gm.jpg",
+      "imageFile": "Beverages_1578_Crescent_Date_Syrup_Bottle_340gm.jpg"
+    },
+    {
+      "productId": "prod_swagath_dabur_chyawanprakash_1345",
+      "productName": "Dabur Chyawanprakash SugarFree - 500gm",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1344_Dabur_Chyawanprakash_SugarFree_-_500gm.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1344_Dabur_Chyawanprakash_SugarFree_-_500gm.jpg",
+      "s3Key": "products/beverages/Beverages_1344_Dabur_Chyawanprakash_SugarFree_-_500gm.jpg",
+      "imageFile": "Beverages_1344_Dabur_Chyawanprakash_SugarFree_-_500gm.jpg"
+    },
+    {
+      "productId": "prod_swagath_dabur_glucose_d_175o_1643",
+      "productName": "Dabur Glucose - D 17.5oz",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1642_Dabur_Glucose_-_D_17.5oz.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1642_Dabur_Glucose_-_D_17.5oz.jpg",
+      "s3Key": "products/beverages/Beverages_1642_Dabur_Glucose_-_D_17.5oz.jpg",
+      "imageFile": "Beverages_1642_Dabur_Glucose_-_D_17.5oz.jpg"
+    },
+    {
+      "productId": "prod_swagath_dabur_real_guava_nec_1507",
+      "productName": "Dabur Real Guava Nectar - 1L",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1506_Dabur_Real_Guava_Nectar_-_1L.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1506_Dabur_Real_Guava_Nectar_-_1L.jpg",
+      "s3Key": "products/beverages/Beverages_1506_Dabur_Real_Guava_Nectar_-_1L.jpg",
+      "imageFile": "Beverages_1506_Dabur_Real_Guava_Nectar_-_1L.jpg"
+    },
+    {
+      "productId": "prod_swagath_dabur_red_rose_water_1359",
+      "productName": "Dabur Red Rose Water - 250ml",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1358_Dabur_Red_Rose_Water_-_250ml.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1358_Dabur_Red_Rose_Water_-_250ml.jpg",
+      "s3Key": "products/beverages/Beverages_1358_Dabur_Red_Rose_Water_-_250ml.jpg",
+      "imageFile": "Beverages_1358_Dabur_Red_Rose_Water_-_250ml.jpg"
+    },
+    {
+      "productId": "prod_swagath_dabur_rose_syrup_710_1416",
+      "productName": "Dabur Rose Syrup - 710ml",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1415_Dabur_Rose_Syrup_-_710ml.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1415_Dabur_Rose_Syrup_-_710ml.jpg",
+      "s3Key": "products/beverages/Beverages_1415_Dabur_Rose_Syrup_-_710ml.jpg",
+      "imageFile": "Beverages_1415_Dabur_Rose_Syrup_-_710ml.jpg"
+    },
+    {
+      "productId": "prod_swagath_deccan_firstsip_ging_1549",
+      "productName": "Deccan FirstSip Ginger Tea Decoction 150ml",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1548_Deccan_FirstSip_Ginger_Tea_Decoction_150ml.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1548_Deccan_FirstSip_Ginger_Tea_Decoction_150ml.jpg",
+      "s3Key": "products/beverages/Beverages_1548_Deccan_FirstSip_Ginger_Tea_Decoction_150ml.jpg",
+      "imageFile": "Beverages_1548_Deccan_FirstSip_Ginger_Tea_Decoction_150ml.jpg"
+    },
+    {
+      "productId": "prod_swagath_deccan_firstsip_masa_1551",
+      "productName": "Deccan FirstSip Masala Tea Decoction 150ml",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1550_Deccan_FirstSip_Masala_Tea_Decoction_150ml.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1550_Deccan_FirstSip_Masala_Tea_Decoction_150ml.jpg",
+      "s3Key": "products/beverages/Beverages_1550_Deccan_FirstSip_Masala_Tea_Decoction_150ml.jpg",
+      "imageFile": "Beverages_1550_Deccan_FirstSip_Masala_Tea_Decoction_150ml.jpg"
+    },
+    {
+      "productId": "prod_swagath_deccan_firstsip_plai_1550",
+      "productName": "Deccan FirstSip Plain Tea Decoction 150ml",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1549_Deccan_FirstSip_Plain_Tea_Decoction_150ml.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1549_Deccan_FirstSip_Plain_Tea_Decoction_150ml.jpg",
+      "s3Key": "products/beverages/Beverages_1549_Deccan_FirstSip_Plain_Tea_Decoction_150ml.jpg",
+      "imageFile": "Beverages_1549_Deccan_FirstSip_Plain_Tea_Decoction_150ml.jpg"
+    },
+    {
+      "productId": "prod_swagath_deccan_firstsip_sula_1552",
+      "productName": "Deccan FirstSip Sulaimani Tea 150ml",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1551_Deccan_FirstSip_Sulaimani_Tea_150ml.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1551_Deccan_FirstSip_Sulaimani_Tea_150ml.jpg",
+      "s3Key": "products/beverages/Beverages_1551_Deccan_FirstSip_Sulaimani_Tea_150ml.jpg",
+      "imageFile": "Beverages_1551_Deccan_FirstSip_Sulaimani_Tea_150ml.jpg"
+    },
+    {
+      "productId": "prod_swagath_deep_coconut_water_6_1657",
+      "productName": "Deep Coconut Water - 6.8oz",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1656_Deep_Coconut_Water_-_6.8oz.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1656_Deep_Coconut_Water_-_6.8oz.jpg",
+      "s3Key": "products/beverages/Beverages_1656_Deep_Coconut_Water_-_6.8oz.jpg",
+      "imageFile": "Beverages_1656_Deep_Coconut_Water_-_6.8oz.jpg"
+    },
+    {
+      "productId": "prod_swagath_deep_tea_of_assam_ma_1370",
+      "productName": "Deep Tea Of Assam (Mamri) - 28oz",
+      "category": "Beverages",
+      "success": true,
+      "oldUrl": "http://localhost:3002/images/Swagath/Beverages_1369_Deep_Tea_Of_Assam_(Mamri)_-_28oz.jpg",
+      "newUrl": "https://swagath-product-images-2024.s3.amazonaws.com/products/beverages/Beverages_1369_Deep_Tea_Of_Assam_%28Mamri%29_-_28oz.jpg",
+      "s3Key": "products/beverages/Beverages_1369_Deep_Tea_Of_Assam_(Mamri)_-_28oz.jpg",
+      "imageFile": "Beverages_1369_Deep_Tea_Of_Assam_(Mamri)_-_28oz.jpg"
+    }
+  ]
+}
